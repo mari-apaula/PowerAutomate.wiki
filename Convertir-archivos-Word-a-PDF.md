@@ -4,7 +4,7 @@ El siguiente flujo implementado en Power Automate, lo que nos ayuda a realizar e
 ## Funcionamiento:
 Primero que nada se debe de elegir la manera en la que el flujo se va a ejecutar, esto se realiza en a la hora de crear un flujo nuevo, se elige el ***desencadenador***; los cuales hay una gran variedad, uno de los que usamos para comprobar el funcionamientos de los flujos es el desencadenador manual, llamado **"Flujo de nube instantánea"** el cual nos permite ejecutar el flujo cuando nosotros queramos de manera manual, así podemos evitarnos problemas si es que hay errores con el flujo.
 
-![](file:///C:/Users/santy/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20de%20pantalla%20(119).png)
+![imagen_crear_flujos](file:///C:/Users/santy/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20de%20pantalla%20(119).png)
 
 En el caso de este flujo se utiliza un desencadenante automático (**"Flujo de nube automatizado"**) de One Drive Business, el cual se llama **"Cuando se crea un archivo (solo propiedades)"**, que como su nombre indica el flujo empezará su ejecución cuando se crea un archivo dentro de un directorio en One Drive de manera automática.
 
