@@ -1,4 +1,4 @@
-# Revisión del Flujo en Power Automate
+# Ejemplo 1: Lectura de carpetas con desencadenador OneDrive
 
 ## Imagen 1
 ![Flujo 1](https://drive.google.com/uc?export=view&id=196SfgHb0NLwswhIcAVwj45Seu040TwwP)
