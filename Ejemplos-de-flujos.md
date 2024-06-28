@@ -98,3 +98,5 @@
 - **Correo Electrónico**: Finalmente, se envía un correo electrónico.
 
 Parece ser un flujo de trabajo en una plataforma de automatización (probablemente Microsoft Power Automate), diseñado para manejar archivos en una carpeta de SharePoint y enviar notificaciones por correo electrónico basadas en ciertas condiciones.
+
+Nota: La mejor opción de uso es SherePoint pero contiene un problema, solo se puede usar si contamos con la dirección respectiva, sino, no funcionara.
