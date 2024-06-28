@@ -2,6 +2,7 @@
 
 ## Imagen 1
 ![Flujo 1](https://drive.google.com/uc?export=view&id=196SfgHb0NLwswhIcAVwj45Seu040TwwP)
+![Imagen 1](https://drive.google.com/file/d/1q06QQ_jyfjmL8kSKHIDgQN_cvCvrDdqQ/view?usp=sharing)
 
 ### Descripción
 1. **Disparador: "Cuando se modifica un archivo"**:
@@ -59,7 +60,7 @@
 # Descripción del Flujo de Trabajo
 
 ## Imagen 1
-![Imagen 1](https://drive.google.com/file/d/1q06QQ_jyfjmL8kSKHIDgQN_cvCvrDdqQ/view?usp=sharing)
+![Flujo 1](https://drive.google.com/uc?export=view&id=1q06QQ_jyfjmL8kSKHIDgQN_cvCvrDdqQ)
 
 ### Observaciones:
 - **Disparador**: La acción inicial está configurada para activarse "Cuando se crea o se modifica un archivo en una carpeta (en desuso)" en SharePoint.
@@ -67,7 +68,7 @@
 - **Acción 2**: "Inicializar variable".
 
 ## Imagen 2
-![Imagen 2](https://drive.google.com/file/d/1rdtaymuP9NzmQ1COyudTticwSzKt4uv0/view?usp=sharing)
+![Flujo 1](https://drive.google.com/uc?export=view&id=1rdtaymuP9NzmQ1COyudTticwSzKt4uv0)
 
 ### Observaciones:
 - **Condición**: Hay una condición que bifurca el flujo en dos ramas (True y False).
@@ -79,7 +80,7 @@
 - **Rama False**: No hay acciones definidas en la imagen para esta rama.
 
 ## Imagen 3
-![Imagen 3](https://drive.google.com/file/d/1JJrOzDNzAdMUa0zBj02Voi8kZStwdI6d/view?usp=sharing)
+![Flujo 1](https://drive.google.com/uc?export=view&id=1JJrOzDNzAdMUa0zBj02Voi8kZStwdI6d)
 
 ### Observaciones:
 - **Acción**: "Enviar correo electrónico (V2)".
