@@ -8,6 +8,8 @@ Primero que nada se debe de elegir la manera en la que el flujo se va a ejecutar
 
 En el caso de este flujo se utiliza un desencadenante automático (**"Flujo de nube automatizado"**) de One Drive Business, el cual se llama **"Cuando se crea un archivo (solo propiedades)"**, que como su nombre indica el flujo empezará su ejecución cuando se crea un archivo dentro de un directorio en One Drive de manera automática.
 
+![imagen_desencadenador](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/Captura%20de%20pantalla%20(120).png)
+
 Una vez elegido el desencadenador dentro de este hay varias opciones, que se conocen como ***parámetros***, en los cuales nos van a pedir la dirección de nuestra carpeta dentro del One Drive (en la cual va a estar funcionando el flujo). Este desencadenador no tiene más parámetros obligatorios a rellenar, por lo que se continua con el procedimiento.
 
 El siguiente paso es comprobar si es archivo que se crea en la carpeta asignada es un archivo Word o no, ya que si es cualquier otro tipo de archivo puede haber problemas a la hora de crear el PDF, o por otro lado directamente no se podría transformar el archivo a PDF. Para realizar esta comprobación tenemos procedimientos de control, los cuales nos permiten tener ciertas condiciones o ciclos repetitivos para que nuestro flujo se ejecute de la manera que queramos.
