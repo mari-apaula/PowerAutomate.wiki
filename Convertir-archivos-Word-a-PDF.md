@@ -34,4 +34,8 @@ Y por último, ya para concluir con la conversión del archivo Word, tenemos que
 
 ![imagen_crear_archivo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_8.png)
 
-De esta manera concluye la conversión de archivos Word a PDF con un flujo usando la herramienta de Power Automate, una cosa a tener en cuanta es que a la hora de crear un archivo en la misma dirección dónde el flujo está funcionando, al este ser un flujo automático, este se ejecutará siempre que se crea o añade un archivo la carpeta, por esto es muy importante la *condición* para comprobar que el archivo que se va a transformar sea un Word y que el flujo no esté funcionando de manera automática e indefinida. 
+De esta manera concluye la conversión de archivos Word a PDF con un flujo usando la herramienta de Power Automate, una cosa a tener en cuanta es que a la hora de crear un archivo en la misma dirección dónde el flujo está funcionando, al este ser un flujo automático, este se ejecutará siempre que se crea o añade un archivo la carpeta, por esto es muy importante la *condición* para comprobar que el archivo que se va a transformar sea un Word y que el flujo no esté funcionando de manera automática e indefinida.
+
+## Video de referencia:
+
+Enlace: https://www.youtube.com/watch?v=a9c_wdzGjFM
