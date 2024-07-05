@@ -12,9 +12,11 @@ En el caso de este flujo se utiliza un desencadenante automático (**"Flujo de n
 
 Una vez elegido el desencadenador dentro de este hay varias opciones, que se conocen como ***parámetros***, en los cuales nos van a pedir la dirección de nuestra carpeta dentro del One Drive (en la cual va a estar funcionando el flujo). Este desencadenador no tiene más parámetros obligatorios a rellenar, por lo que se continua con el procedimiento.
 
-El siguiente paso es comprobar si es archivo que se crea en la carpeta asignada es un archivo Word o no, ya que si es cualquier otro tipo de archivo puede haber problemas a la hora de crear el PDF, o por otro lado directamente no se podría transformar el archivo a PDF. Para realizar esta comprobación tenemos procedimientos de control, los cuales nos permiten tener ciertas condiciones o ciclos repetitivos para que nuestro flujo se ejecute de la manera que queramos.
+![imagen_parametros](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/Captura%20de%20pantalla%20(121).png)
 
-En este caso usamos una **Coundición**, la cual comprueba si el archivo es un Word o no, para ello dentro de la condición hay un menú donde nos deja elegir la condición que se debe cumplir para que el flujo siga su proceso. En el caso de este flujo va a comprobar si el nombre del archivo con su extensión termina en ***.docx***, que corresponde a los archivos Word.
+El siguiente paso es comprobar si es archivo que se crea en la carpeta asignada es un archivo Word o no, ya que si es cualquier otro tipo de archivo puede haber problemas a la hora de crear el PDF, o por otro lado, directamente no se podría transformar el archivo a PDF. Para realizar esta comprobación tenemos procedimientos de control, los cuales nos permiten tener ciertas condiciones o ciclos repetitivos para que nuestro flujo se ejecute de la manera que queramos.
+
+En este caso usamos una **Condición**, la cual comprueba si el archivo es un Word o no, para ello dentro de la condición hay un menú donde nos deja elegir la condición que se debe cumplir para que el flujo siga su proceso. En el caso de este flujo va a comprobar si el nombre del archivo con su extensión termina en ***.docx***, que corresponde a los archivos Word.
 
 Ahora el flujo puede seguir dos caminos (si lo analizamos de manera gráfica), uno si la condición resulta verdadera, es decir que si cumple con la condición; o si la condición nos devuelve falso, y no cumple con la condición establecida. En el caso de no cumplir, simplemente el flujo termina y no ocurre nada, pero en caso de cumplir la condición el flujo procederá a ejecutar los pasos necesarios para terminar con la conversión a PDF.
 
