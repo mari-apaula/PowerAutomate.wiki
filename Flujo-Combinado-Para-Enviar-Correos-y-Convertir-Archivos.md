@@ -14,7 +14,7 @@ Después hacemos el filtro de las filas, en este caso tomamos la columna ***Esta
 
 ![imagen_filtro](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_11.png)
 
-Para el primer caso, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **1**, y otra columna de control tiene el valor de ***Pendiente***, esto para controlar que no se envíen correos siempre que se ejecute el código. Otro paso para controlar esto, una vez enviado el correo, inmediatamente después modificamos la columna de ***Control***, para que ponga, ***Enviado***, y así reflejar que se ha completado la acción.
+Para el primer caso, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **1**, y otra columna de control tiene el valor de ***Pendiente***, esto para controlar que no se envíen correos siempre que se ejecute el flujo. Otro paso para controlar esto, una vez enviado el correo, inmediatamente después modificamos la columna de ***Control***, para que ponga, ***Enviado***, y así reflejar que se ha completado la acción.
 
 - Condición de control:
 
@@ -27,3 +27,17 @@ Para el primer caso, vamos a enviar un correo si el número de la columna ***Est
 - Actualizar valor de columna ***Control***:
 
 ![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_14.png)
+
+Para el segundo caso, es parecido al primero, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **2**, y la columna de ***Control*** tiene el valor de ***Enviado***. Y el último paso es modificar la columna de ***Control***, para que ponga, ***Revisado***, y así reflejar que se ha completado la acción.
+
+- Condición de control:
+
+![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_15.png)
+
+- Enviar correo:
+
+![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_16.png)
+
+- Actualizar valor de columna ***Control***:
+
+![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_17.png)
