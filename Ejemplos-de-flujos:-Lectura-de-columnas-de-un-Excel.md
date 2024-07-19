@@ -1,5 +1,8 @@
 # Flujo de Power Automate para Enumerar Filas de una Tabla y Enviar Correo
 
+![Eliminar Duplicados](https://drive.google.com/uc?export=view&id=1ote7wvKOhNmgmocU1gf8M3SpXHuME2Ic)
+
+
 Este flujo de Power Automate tiene como objetivo enumerar las filas de una tabla en un archivo Excel y enviar los valores concatenados por correo electrónico.
 
 ## Descripción del Flujo
@@ -77,3 +80,53 @@ El flujo concatenará los valores de la columna `ASIGNATURA` en el archivo Excel
 - Verifica las conexiones y permisos necesarios para acceder al archivo Excel en OneDrive.
 
 Con estos pasos, deberías tener un flujo que enumere las filas de una tabla en un archivo Excel y envíe los valores concatenados por correo electrónico.
+
+# Flujo de Power Automate para Filtrar Filas Duplicadas de una Tabla y Enviar Correo
+
+![Flujo 2](https://drive.google.com/uc?export=view&id=1DJcNAPkcsMEqAk_cwz92iO6GNAgB-ZWK)
+![Flujo 3](https://drive.google.com/uc?export=view&id=1kBbRju_Jw_7GwTxIRg7ud-WwOLk5MY6A)
+
+## Eliminación de Duplicados
+
+Para eliminar duplicados en la lista de asignaturas, añadimos una condición adicional antes de concatenar y establecer la variable. 
+
+### 1. Inicializar Variable Adicional
+
+- **Nombre**: `texto_asignatura`
+- **Tipo**: `String`
+- **Valor Inicial**: (vacío)
+
+![Flujo 4](https://drive.google.com/uc?export=view&id=1lZHsWHFFGvnUPciOvBlnCNWqkE8XZuq8)
+
+### 2. Aplicar a Cada Uno
+
+- **Select an output from previous steps**: `body/value`
+
+![Flujo 5](https://drive.google.com/uc?export=view&id=1I04Ddx8CoeDhIvmTV7zhg3hDQLDdLQ9r)
+
+### 3. Condición
+
+- **Expresión de Condición**: 
+  - `ASIGNATURA` does not contain `texto_asignatura`
+
+![Flujo 6](https://drive.google.com/uc?export=view&id=1witJ-j7aKXXHYXncRamA8JJ3NQ8OzgGl)
+
+### 4. Redactar
+
+- **Entradas**: `concat(variables('lista_asignaturas'), item()?['ASIGNATURA'], ', ')`
+
+![Flujo 5](https://drive.google.com/uc?export=view&id=1s7rNTEpOc8b-WCaJlz4yoEfoi--2jBYq)
+
+### 5. Establecer Variable
+
+- **Nombre**: `lista_asignaturas`
+- **Valor**: Salidas de la acción "Redactar"
+
+![Flujo 7](https://drive.google.com/uc?export=view&id=1BHEHHlDwkCVFn8bX1fPspzFIHZsaLhKc)
+
+## Resultado
+
+El flujo concatenará los valores de la columna `ASIGNATURA` en el archivo Excel, eliminará duplicados y enviará un correo electrónico con estos valores.
+
+### Ejemplo de Correo Electrónico
+
