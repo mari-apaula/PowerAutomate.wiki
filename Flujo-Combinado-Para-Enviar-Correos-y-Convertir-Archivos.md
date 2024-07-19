@@ -14,11 +14,11 @@ Después hacemos el filtro de las filas, en este caso tomamos la columna ***Esta
 
 ![imagen_filtro](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_11.png)
 
-Para el primer caso, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **1**, y otra columna de control tiene el valor de ***Pendiente***, esto para controlar que no se envíen correos siempre que se ejecute el flujo. Otro paso para controlar esto, una vez enviado el correo, inmediatamente después modificamos la columna de ***Control***, para que ponga, ***Enviado***, y así reflejar que se ha completado la acción.
+Para el primer caso, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **1**, y otra columna de control tiene el valor de *Pendiente*, esto para controlar que no se envíen correos siempre que se ejecute el flujo. Otro paso para controlar esto, una vez enviado el correo, inmediatamente después modificamos la columna de ***Control***, para que ponga, *Enviado*, y así reflejar que se ha completado la acción.
 
 - Condición de control:
 
-![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_12.png)
+![imagen_control](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_12.png)
 
 - Enviar correo:
 
@@ -26,13 +26,13 @@ Para el primer caso, vamos a enviar un correo si el número de la columna ***Est
 
 - Actualizar valor de columna ***Control***:
 
-![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_14.png)
+![imagen_actualizacion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_14.png)
 
-Para el segundo caso, es parecido al primero, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **2**, y la columna de ***Control*** tiene el valor de ***Enviado***. Y el último paso es modificar la columna de ***Control***, para que ponga, ***Revisado***, y así reflejar que se ha completado la acción.
+Para el segundo caso, es parecido al primero, vamos a enviar un correo si el número de la columna ***Estatus_revisión_plan***, es **2**, y la columna de ***Control*** tiene el valor de *Enviado*. Y el último paso es modificar la columna de ***Control***, para que ponga, *Revisado*, y así reflejar que se ha completado la acción.
 
 - Condición de control:
 
-![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_15.png)
+![imagen_condicion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_15.png)
 
 - Enviar correo:
 
@@ -40,4 +40,22 @@ Para el segundo caso, es parecido al primero, vamos a enviar un correo si el nú
 
 - Actualizar valor de columna ***Control***:
 
-![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_17.png)
+![imagen_actualizacion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_17.png)
+
+Y para finalizar el Flujo, el último filtrado de filas, en este caso antes de notificar con un correo que la tarea correspondiente ha finalizado, vamos a convertir un archivo Word que se encuentre en una carpeta que nosotros especifiquemos, a un archivo Pdf. Esto con la condición de que la columna ***Estatus_revisión_plan*** tenga el valor de **3**,  y que la columna de ***Control*** tenga el valor de *Revisado*. Una vez cumpla la condición,  se mostraran los archivos de la carpeta que especificamos, y con esto se procederá con la conversión del archivo a Pdf. Este se explica de mejor forma con el siguiente flujo: https://github.com/mari-apaula/PowerAutomate/wiki/Convertir-archivos-Word-a-PDF.
+
+![imagen_conversion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_18.png)
+
+Una vez finaliza la conversión como en los anteriores filtros, se envia un correo y se actualiza la columna ***Control*** con el valor de *Finalizado*. Otra modificación que se realiza en este paso es la actualización de la columna ***Observaciones del Equipo de Calidad***, con el valor de *Completo, firmado y unido* para dar por culminado el flujo.
+
+- Condición de control:
+
+![imagen_condicion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_19.png)
+
+- Enviar correo:
+
+![imagen_correo](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_20.png)
+
+- Actualizar valor de columna ***Control***:
+
+![imagen_actualizacion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_21.png)
