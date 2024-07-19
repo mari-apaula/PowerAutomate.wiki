@@ -59,3 +59,7 @@ Una vez finaliza la conversión como en los anteriores filtros, se envia un corr
 - Actualizar valor de columna ***Control***:
 
 ![imagen_actualizacion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_21.png)
+
+
+## Video de Referencia:
+https://www.youtube.com/watch?v=vsaXArXakDk
