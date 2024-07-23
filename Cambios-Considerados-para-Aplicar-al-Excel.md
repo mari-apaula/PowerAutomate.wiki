@@ -1,6 +1,10 @@
 # Dar formato de Tabla:
 
-Antes de empezar a implementar el flujo, tenemos que darle un formato de tabla al documento de Excel en las filas y columnas con las que vamos a trabajar. Después le asignamos un nombre para identificar de mejor manera la tabla, y con esto ya podemos trabajar en el flujo con la tabla que se creó. Esto es para que dentro de **Power Automate**, en las acciones que involucran documentos de Excel, podamos trabajar con las columnas que necesitamos; a la hora de darle el formato de tabla a las filas y columnas, debemos tener en cuenta que los valores de la primera fila van a ser los nombres que identifiquen cada columna.
+Antes de empezar a implementar el flujo, tenemos que darle un formato de tabla al documento de Excel en las filas y columnas con las que vamos a trabajar. Después le asignamos un nombre para identificar de mejor manera la tabla, y con esto ya podemos trabajar en el flujo con la tabla que se creó. 
+
+Esto nos sirve para que dentro de **Power Automate**, en las acciones que involucran documentos de Excel, podamos trabajar con las columnas que necesitamos; a la hora de darle el formato de tabla a las filas y columnas, debemos tener en cuenta que los valores de la primera fila van a ser los nombres que identifiquen cada columna.
+
+https://github.com/user-attachments/assets/93d1291e-4e27-4052-bd87-9bfd416c6d10
 
 # Modificación de Columnas:
 
