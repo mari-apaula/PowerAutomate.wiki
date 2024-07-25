@@ -25,3 +25,9 @@ De igual manera tenemos parámetros obligatorios de rellenar y parámetros avanz
 
 ![Captura de pantalla 2024-07-24 182428](https://github.com/user-attachments/assets/18fa8dd5-f527-445b-b75a-b52b6b9607cf)
 
+Antes de continuar con las demás acciones es necesario abrir un paréntesis para explicar algo muy importante, que tiene que ver con  los parámetros dentro de las acciones del flujo. Ciertos parámetros dentro de las acciones nos deja añadir datos que hacen referencia a pasos anteriores, y también de insertar expresiones o funciones que nos ofrece Power Automate, estas últimas dentro del flujo no las vamos a utilizar.
+
+Para seleccionar esta opción debemos seleccionar el parámetro nos debe de aparecer en azul, el símbolos de un rayo (🗲), el cuál corresponde para seleccionar datos de pasos anteriores; y el de una función matemática ($fx$), para las expresiones o funciones.
+
+![Captura de pantalla 2024-07-24 200204](https://github.com/user-attachments/assets/17fb91cc-cc0f-4fb9-a66c-19ddece23c94)
+
