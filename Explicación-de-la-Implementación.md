@@ -30,4 +30,3 @@ Antes de continuar con las demás acciones es necesario abrir un paréntesis par
 Para seleccionar esta opción debemos seleccionar el parámetro nos debe de aparecer en azul, el símbolos de un rayo (🗲), el cuál corresponde para seleccionar datos de pasos anteriores; y el de una función matemática ($fx$), para las expresiones o funciones.
 
 ![Captura de pantalla 2024-07-24 200204](https://github.com/user-attachments/assets/17fb91cc-cc0f-4fb9-a66c-19ddece23c94)
-
