@@ -25,8 +25,59 @@ De igual manera tenemos parámetros obligatorios de rellenar y parámetros avanz
 
 ![Captura de pantalla 2024-07-24 182428](https://github.com/user-attachments/assets/18fa8dd5-f527-445b-b75a-b52b6b9607cf)
 
+## Referencias y Expresiones
 Antes de continuar con las demás acciones es necesario abrir un paréntesis para explicar algo muy importante, que tiene que ver con  los parámetros dentro de las acciones del flujo. Ciertos parámetros dentro de las acciones nos deja añadir datos que hacen referencia a pasos anteriores, y también de insertar expresiones o funciones que nos ofrece Power Automate, estas últimas dentro del flujo no las vamos a utilizar.
 
 Para seleccionar esta opción debemos seleccionar el parámetro nos debe de aparecer en azul, el símbolos de un rayo (🗲), el cuál corresponde para seleccionar datos de pasos anteriores; y el de una función matemática ($fx$), para las expresiones o funciones.
 
 ![Captura de pantalla 2024-07-24 200204](https://github.com/user-attachments/assets/17fb91cc-cc0f-4fb9-a66c-19ddece23c94)
+
+## Bucles (Aplicar a cada uno o For each)
+Los bucles pertenecen a las acciones de **Control**. Dentro de los bucles solo se encuentra un parámetro, que itera por cada uno de los elementos a los que se haga referencia en este. Aquí debemos añadir el parámetro haciendo referencia a al paso anterior de *Enumerar las filas de una tabla*, de las opciones que tenemos debemos seleccionar `body/value`. Esto se debe aplicar a cada uno de los *For each* que se encuentran después de los filtros.
+
+A la hora de crear el flujo, si se lo implementa desde cero, nos daremos cuenta que el bucle se genera solo, esto ocurre si después de los filtros aplicados a las filas, añadimos una acción que haga referencia a esta acción de filtro llamada *Enumerar las filas de una tabla*.
+
+![Captura de pantalla 2024-07-25 175412](https://github.com/user-attachments/assets/941b8afd-35b9-42b2-b57a-237f681d2ddd)
+
+## Condiciones
+Dentro de las condiciones, que al igual que los bucles son acciones de **Control**, hay tres parámetros a rellenar. Estos parámetros se podrían dividir en dos, los parámetros a evaluar, y la expresión con la que queremos que funcione la condición.
+
+El primero de los parámetros, que es la casilla de la izquierda, debemos colocar un elemento que hace referencia a la acción previa de *Enumerar las filas de una tabla*, en este caso la columna de `control`.
+
+El segundo parámetro, el del medio, podremos elegir entre un listado de expresiones, la que nos interesa para esta condición es la que se llama `is equal to`.
+
+Y por último la casilla de la derecha, es el valor que queremos que cumpla esta columna para que el flujo siga con las acciones, en este caso es *Pendiente*.
+
+Para las demás condiciones se deben colocar los mismo parámetros, a excepción del ultimo, ya que este depende del filtro previo que hayamos realizado. En el caso de nuestro flujo la **Condición 1** debe tener *Enviado*, y la **Condición 2** *Revisado*.
+
+![Captura de pantalla 2024-07-25 181025](https://github.com/user-attachments/assets/3b98f32a-51c8-49c2-a0c6-16d0eeb13bfd)
+
+## Enviar correos
+La acción para enviar correos se llama *Enviar correo electrónico (V2)*, y pertenece a las acciones de **Office 365 Outlook**. Estas acciones tienen 3 parámetros obligatorios, y 7 parámetros avanzados, que como ya sabemos son opcionales. Dentro de los parámetros tenemos la opción de escribir directamente, o hacer referencia a acciones anteriores. En este caso va a depender del parámetro, pero se va a realizar una combinación de ambas opciones.
+### Parámetros:
+- **A:** En este parámetro vamos a hacer referencia a la acción de filtro de *Enumerar las filas de una tabla*, y elegimos la columna de `correos_par_revisor` o la de `correos_autor`, ya que dependiendo del filtro se le envía el correo a uno o al otro.
+- **Asunto:** Aquí podemos escribir el asunto que queramos, con la opción hacer dinámico el mensaje, haciendo referencia a las columnas del documento del Excel, podemos elegir cualquiera, en este ejemplo ponemos el nombre de la asignatura `ASIGNATURA`.
+- **Cuerpo:** Para este parámetro lo mismo, podemos personalizar el mensaje a nuestro gusto haciendo referencia a columnas del Excel, por ejemplo haciendo referencia al `PAR REVISOR`.
+- **Importancia:** Uno de los parámetros avanzados que vamos a usar el de importancia, aquí le podemos dar el nivel de importancia al correo, en este caso *Normal*, para que el correo no se pierda en el Spam o Correos no deseados del destinatario.
+
+![Captura de pantalla 2024-07-25 183045](https://github.com/user-attachments/assets/a455120c-6d1b-4a18-9608-2c07f4a55feb)
+
+## Actualización de contenido
+Para finalizar con las acciones de cada uno de los filtros, hacemos una actualización de una o varias columnas, para ello debemos usar la acción de *Actualizar una fila*, de **Excel Online (Business)**. Esta acción tiene 6 parámetros obligatorios, y varios parámetros avanzados, los cuales dependen del número de columnas de nuestra tabla. En el caso de este flujo vamos a elegir las columnas de **Control** y la de **Observaciones Del Equipo De Calidad**, que son las que se modifican, a la hora de finalizar el flujo.
+
+Los parámetros son parecidos a los que vimos en la acción de **Enumerar las filas de una tabla**, así que será breve la explicación en este punto.
+Parámetros:
+- **ubicación:** El sitio donde tenemos el documento de Excel, en este caso **OneDrive for Business**.
+- **Biblioteca De Documentos:** Depende del sitio que elijamos, en este caso **OneDrive**.
+- **Archivo:** La ruta de nuestro Excel, dentro del OneDrive.
+- **Tabla:** Nombre de la tabla del Excel.
+- **Columna De Clave:** Este parámetro hace referencia a un valor que no se repita, y que sirva como un identificador de la fila, en este caso **ASIGNATURA**.
+- **Valor De Clave:** Al igual que el parámetro anterior es como un identificador, pero en este caso necesitamos el valor de la columna, para esto se hace referencia a *Enumerar las filas de una tabla*, y elegimos `ASIGNATURA`.
+- **Control:** Aquí colocamos el valor que queremos ubicar en esta columna.
+    1. **Actualizar una fila:** `Enviado`
+    2. **Actualizar una fila 1:** `Revisado`
+    3. **Actualizar una fila 2:** `Finalizado`
+- **Observaciones Del Equipo De Calidad:** Valor para ubicar en la columna, en este caso solo se actualiza esta columna en **Actualizar una fila 2:**. `Completo, firmado y unido`.
+
+![Captura de pantalla 2024-07-25 185242](https://github.com/user-attachments/assets/ea5bf69f-c25e-43d2-a08c-9bb171a19d97)
+
