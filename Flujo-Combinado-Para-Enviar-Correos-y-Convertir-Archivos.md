@@ -61,5 +61,10 @@ Una vez finaliza la conversión como en los anteriores filtros, se envia un corr
 ![imagen_actualizacion](https://github.com/santyago0/imgs_powerautomate/blob/main/imagenes/cap_21.png)
 
 
+## Recomendaciones
+Durante el desarrollo de los flujos nos hemos encontrado con varios problemas, uno de ellos es el uso de las acciones de SharePoint, ya que con nuestro correo institucional nos tenemos la posibilidad de usar estas acciones, ya que no podemos crear SharePoints propios. Y con SharePoint tenemos una gran cantidad de acciones que son muy útiles para el desarrollo de flujos. La primera recomendación es si tenemos la posibilidad de trabajar con SharePoint, usemos estas acciones.
+
+Otro problema son los flujos en paralelo, ya que el flujo implementado trabaja con un desencadenador manual y con un desencadenador automático; pero si solo trabajamos con el automático, este cada vez que detecte un cambio dentro de la careta va a ejecutar el flujo. Entonces cabe la posibilidad de que los correos sean enviados varias veces, esto puede darse a que se trabaja con documentos subidos en la nube, y los cambios que se hacen en la columna de **Control** pueden llegar a tardar en realizarse, y esta columna es la que nos permite controlar esto.
+
 ## Video de Referencia:
 https://www.youtube.com/watch?v=vsaXArXakDk
