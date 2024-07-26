@@ -1,5 +1,18 @@
 # Flujo de Power Automate para Enumerar Filas de una Tabla y Enviar Correo
 
+Debemos seguir los siguientes pasos:
+
+1. Procederemos a crear un flujo en la pestaña "Nuevo Flujo", y en las opciones que se nos despliegan, usaremos la llamada "Flujo de nube instantánea"
+
+![Flujo 11](https://drive.google.com/uc?export=view&id=1mqdx4mN1B4aaOMdj4zTSkzjt5dNxWH4U)
+
+2. Crearemos un flujo llamado "Enum_Filas_Excel" y que si desencadenador sea "Desencadenar un flujo manualmente"
+
+![Flujo 36](https://drive.google.com/uc?export=view&id=1u7bt_pEXTHtfbF98LVwo_ksBIgkIT4Xz)
+
+# Procedimiento de creación
+## Flujo completo
+
 ![Eliminar Duplicados](https://drive.google.com/uc?export=view&id=1ote7wvKOhNmgmocU1gf8M3SpXHuME2Ic)
 
 
