@@ -1,5 +1,15 @@
 # Ejemplo 1: Lectura de carpetas con desencadenador OneDrive
 
+Necesitamos conocer algunas consideraciones previas:
+
+1. En la Plataforma Power Automate, debemos crear un nuevo flujo el cual será "Flujo de nube automatizado"
+
+![Flujo 33](https://drive.google.com/uc?export=view&id=1zR9bxk2QEa0B1d1o5fCpQhMDgs6cuB8m)
+
+2. Llamaremos a nuestro flujo como "OneDrive_Detect_Cambio", el desencadenador sera "Cuando se modifica archivo"
+
+![Flujo 35](https://drive.google.com/uc?export=view&id=1FP3RwdVf72IjNz0a_EYRyTetL3zouZT8)
+
 ## Paso 1
 
 ![Flujo 1](https://drive.google.com/uc?export=view&id=196SfgHb0NLwswhIcAVwj45Seu040TwwP)
