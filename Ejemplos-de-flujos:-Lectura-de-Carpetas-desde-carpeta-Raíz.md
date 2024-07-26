@@ -1,38 +1,67 @@
 # Ejemplo 1: Lectura de carpetas con desencadenador OneDrive
 
-## Imagen 1
+## Paso 1
+
 ![Flujo 1](https://drive.google.com/uc?export=view&id=196SfgHb0NLwswhIcAVwj45Seu040TwwP)
-![Imagen 1](https://drive.google.com/file/d/1q06QQ_jyfjmL8kSKHIDgQN_cvCvrDdqQ/view?usp=sharing)
 
 ### Descripción
 1. **Disparador: "Cuando se modifica un archivo"**:
    - El flujo se inicia cuando se modifica un archivo en una ubicación específica.
+
+![Flujo 22](https://drive.google.com/uc?export=view&id=1yDnBGIeGbRJZQked7Mq87Golw2hBLW4K)
+
 2. **Acción: "Mostrar los archivos de la carpeta raíz"**:
    - El flujo obtiene la lista de archivos en la carpeta raíz.
+
 3. **Acción: "Inicializar variable"**:
    - Se inicializa una variable, aunque no se especifica su tipo ni su valor inicial.
 
-## Imagen 2
-![Flujo 2](https://drive.google.com/uc?export=view&id=1UBCpwDsFADm43ZEvJWRX6hqQQnO42JuF)
+![Flujo 23](https://drive.google.com/uc?export=view&id=1afIVIs1l1va7mHf3FmZWHKCyrj0YaLcU)
+
+## Paso 2
+
+![Flujo 24](https://drive.google.com/uc?export=view&id=1TaKYxS-v6ZLuFBUe-OmwLzSzLoTxdoEl)
 
 ### Descripción
 1. **"Aplicar a cada uno"**:
    - Se itera sobre una colección de elementos.
+
+![Flujo 25](https://drive.google.com/uc?export=view&id=1RYAJh2GzJE52OGEnbgs1trSaMXR_P3XU)
+
 2. **Condición**:
+
+![Flujo 26](https://drive.google.com/uc?export=view&id=1TVQqxFy4TSJJOdiNryvsVQelX0XRo3W3)
+
    - Se evalúa una condición (True o False).
    - **Rama True**:
      - **Mostrar los archivos de la carpeta**: Se listan los archivos de una carpeta.
+
+![Flujo 27](https://drive.google.com/uc?export=view&id=1rx28cd73V1pz_MW0wou2BMCTmvbDWX_M)
+
      - **Para cada (For each)**:
+
+![Flujo 28](https://drive.google.com/uc?export=view&id=19KzqSUvBzg-QXFfkLQgWsvwWbVmJ22w5)
+
        - **Redactar**: Podría ser una acción para redactar un correo o algún otro contenido.
+
+![Flujo 29](https://drive.google.com/uc?export=view&id=1XfrDPFazNP3Hd7YlgEWlB_G81yKyiIga)
+
        - **Establecer variable**: Se actualiza el valor de una variable.
+
+![Flujo 30](https://drive.google.com/uc?export=view&id=1Jv_rv7jnnJo-fb9oV8GZc-IOfg630mHM)
+
    - **Rama False**:
      - No hay acciones especificadas.
 
-## Imagen 3
+## Paso 3
+
 ![Flujo 3](https://drive.google.com/uc?export=view&id=1gdufBnymJFtkEajUY6BTo67SqGQTo9pI)
 
 ### Descripción
 1. **Enviar correo electrónico (V2)**:
+
+![Flujo 31](https://drive.google.com/uc?export=view&id=1SrOHN6NIPGSxF086mNsglM4KcDLeuE7L)
+
    - Se envía un correo electrónico.
 
 ## Observaciones Generales
@@ -55,47 +84,68 @@
 6. **Errores Potenciales**:
    - Asegúrate de manejar posibles errores o excepciones en caso de que alguna acción falle (por ejemplo, manejo de errores en el acceso a archivos o en el envío de correos).
 
-# Ejemplo 2: Lectura de carpetas con desencadenador SharePoint 
+# Ejemplo 2: Lectura de carpetas con desencadenador SharePoint (En caso de contar con los permisos)
 
 # Descripción del Flujo de Trabajo
 
-## Imagen 1
+## Paso 1
 ![Flujo 1](https://drive.google.com/uc?export=view&id=1q06QQ_jyfjmL8kSKHIDgQN_cvCvrDdqQ)
 
 ### Observaciones:
 - **Disparador**: La acción inicial está configurada para activarse "Cuando se crea o se modifica un archivo en una carpeta (en desuso)" en SharePoint.
+
+![Flujo 32](https://drive.google.com/uc?export=view&id=132WD9f0G5qLr_ujJunjO9QLUXk6rBN_H)
+
 - **Acción 1**: "Mostrar los archivos de la carpeta raíz".
 - **Acción 2**: "Inicializar variable".
 
-## Imagen 2
-![Flujo 1](https://drive.google.com/uc?export=view&id=1rdtaymuP9NzmQ1COyudTticwSzKt4uv0)
+![Flujo 23](https://drive.google.com/uc?export=view&id=1afIVIs1l1va7mHf3FmZWHKCyrj0YaLcU)
 
-### Observaciones:
-- **Condición**: Hay una condición que bifurca el flujo en dos ramas (True y False).
-- **Rama True**:
-  - **Acción 1**: "Mostrar los archivos de la carpeta".
-  - **Acción 2**: Un bucle "For each" que incluye:
-    - **Subacción 1**: "Redactar".
-    - **Subacción 2**: "Establecer variable".
-- **Rama False**: No hay acciones definidas en la imagen para esta rama.
+## Paso 2
 
-## Imagen 3
-![Flujo 1](https://drive.google.com/uc?export=view&id=1JJrOzDNzAdMUa0zBj02Voi8kZStwdI6d)
+![Flujo 24](https://drive.google.com/uc?export=view&id=1TaKYxS-v6ZLuFBUe-OmwLzSzLoTxdoEl)
 
-### Observaciones:
-- **Acción**: "Enviar correo electrónico (V2)".
+### Descripción
+1. **"Aplicar a cada uno"**:
+   - Se itera sobre una colección de elementos.
 
-## Interpretación del Flujo:
+![Flujo 25](https://drive.google.com/uc?export=view&id=1RYAJh2GzJE52OGEnbgs1trSaMXR_P3XU)
 
-- **Inicio**: El flujo comienza con un disparador que detecta la creación o modificación de un archivo en una carpeta de SharePoint.
-- **Listar Archivos**: Luego, se muestra el contenido de la carpeta raíz.
-- **Inicializar Variable**: Se inicializa una variable que probablemente se use más adelante en el flujo.
-- **Condición**: Se evalúa una condición (aunque no está clara en las imágenes cuál es esa condición).
-  - **Si la condición es True**:
-    - Se listan los archivos de la carpeta.
-    - Se itera sobre cada archivo con un bucle "For each", donde se realizan dos acciones: redactar (posiblemente el contenido del correo) y establecer una variable.
-  - **Si la condición es False**: No hay acciones definidas en la rama False según la imagen.
-- **Correo Electrónico**: Finalmente, se envía un correo electrónico.
+2. **Condición**:
+
+![Flujo 26](https://drive.google.com/uc?export=view&id=1TVQqxFy4TSJJOdiNryvsVQelX0XRo3W3)
+
+   - Se evalúa una condición (True o False).
+   - **Rama True**:
+     - **Mostrar los archivos de la carpeta**: Se listan los archivos de una carpeta.
+
+![Flujo 27](https://drive.google.com/uc?export=view&id=1rx28cd73V1pz_MW0wou2BMCTmvbDWX_M)
+
+     - **Para cada (For each)**:
+
+![Flujo 28](https://drive.google.com/uc?export=view&id=19KzqSUvBzg-QXFfkLQgWsvwWbVmJ22w5)
+
+       - **Redactar**: Podría ser una acción para redactar un correo o algún otro contenido.
+
+![Flujo 29](https://drive.google.com/uc?export=view&id=1XfrDPFazNP3Hd7YlgEWlB_G81yKyiIga)
+
+       - **Establecer variable**: Se actualiza el valor de una variable.
+
+![Flujo 30](https://drive.google.com/uc?export=view&id=1Jv_rv7jnnJo-fb9oV8GZc-IOfg630mHM)
+
+   - **Rama False**:
+     - No hay acciones especificadas.
+
+## Paso 3
+
+![Flujo 3](https://drive.google.com/uc?export=view&id=1gdufBnymJFtkEajUY6BTo67SqGQTo9pI)
+
+### Descripción
+1. **Enviar correo electrónico (V2)**:
+
+![Flujo 31](https://drive.google.com/uc?export=view&id=1SrOHN6NIPGSxF086mNsglM4KcDLeuE7L)
+
+   - Se envía un correo electrónico.
 
 Parece ser un flujo de trabajo en una plataforma de automatización (probablemente Microsoft Power Automate), diseñado para manejar archivos en una carpeta de SharePoint y enviar notificaciones por correo electrónico basadas en ciertas condiciones.
 
