@@ -66,7 +66,7 @@ La acción para enviar correos se llama *Enviar correo electrónico (V2)*, y per
 Para finalizar con las acciones de cada uno de los filtros, hacemos una actualización de una o varias columnas, para ello debemos usar la acción de *Actualizar una fila*, de **Excel Online (Business)**. Esta acción tiene 6 parámetros obligatorios, y varios parámetros avanzados, los cuales dependen del número de columnas de nuestra tabla. En el caso de este flujo vamos a elegir las columnas de **Control** y la de **Observaciones Del Equipo De Calidad**, que son las que se modifican, a la hora de finalizar el flujo.
 
 Los parámetros son parecidos a los que vimos en la acción de **Enumerar las filas de una tabla**, así que será breve la explicación en este punto.
-Parámetros:
+### Parámetros:
 - **ubicación:** El sitio donde tenemos el documento de Excel, en este caso **OneDrive for Business**.
 - **Biblioteca De Documentos:** Depende del sitio que elijamos, en este caso **OneDrive**.
 - **Archivo:** La ruta de nuestro Excel, dentro del OneDrive.
@@ -81,3 +81,27 @@ Parámetros:
 
 ![Captura de pantalla 2024-07-25 185242](https://github.com/user-attachments/assets/ea5bf69f-c25e-43d2-a08c-9bb171a19d97)
 
+# Conversión de archivos
+Para las filas filtradas con la columna **Estatus_revisión_plan** que tienen el valor de **3**, se realiza otro proceso a parte de enviar correos y actualizar filas. Este proceso hace la conversión a Pdf de los archivos Word de una carpeta dentro de nuestro OneDirve.
+
+## Identificar archivos
+Primero lo que tenemos que hacer es mostrar los archivos que hay en la carpeta en la cual queremos que se realice la conversión. Para esto usamos la acción de **OneDrive for Business** de *Mostrar los archivos de la carpeta*. Esta acción solo tiene un parámetro, al cual le pasamos la ruta de la carpeta de nuestro OneDrive.
+
+![Captura de pantalla 2024-07-25 191342](https://github.com/user-attachments/assets/2629f6b4-4f64-41b8-94a1-226890ebd629)
+
+## Bucle y Condición
+Como ya explicamos como funcionan los bucles y las condiciones, ahora vamos explicar que debemos ubicar en los parámetro de estas acciones.
+
+### Parámetros **For each**:
+Aquí ubicamos un `body/value` que hace referencia a la acción de **Mostrar los archivos de la carpeta**.
+
+![Captura de pantalla 2024-07-25 192430](https://github.com/user-attachments/assets/2ad46809-c3e6-4fe6-a09b-27f688357321)
+
+### Parámetros **Condición**:
+Primer parámetro, hacemos referencia al nombre del archivo, en este caso no se especifica, pero es el nombre junto con la extensión del archivo; que obtenemos al mostrar los archivos previamente. Así que ubicamos `Name` que hace referencia a la acción de **Mostrar los archivos de la carpeta**.
+
+Segundo parámetro, de la lista de expresiones que nos aparecen, debemos elegir `ends with`, para verificar que la extensión del archivo pertenezca a un documento de Word.
+
+Tercer parámetro, colocamos el valor con el que queramos que coincida, en este caso que la extensión del archivo sea `.docx`.
+
+![Captura de pantalla 2024-07-25 192508](https://github.com/user-attachments/assets/984f423a-b8e3-483c-9841-ec06869a46db)
